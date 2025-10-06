@@ -2,7 +2,7 @@
 <html lang="pt-br">
       <html>
           <head>
-            <title>primeira página</title>
+            primeira página
             <meta charset="UTF-8">
             <link rel="stylesheet" href="vormon.curso.artes">
         </head>
